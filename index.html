@@ -14,7 +14,7 @@
 <style>
 body{margin:0;font-family:'Lato',Verdana,Helvetica,sans-serif;font-size:15px;line-height:1.55;color:#222;background:#fff}
 a{color:#1772d0;text-decoration:none}a:hover{color:#f09228}
-.page{max-width:820px;margin:0 auto;padding:24px 16px 40px}
+.page{max-width:900px;margin:0 auto;padding:24px 16px 40px}
 .header{display:flex;gap:32px;align-items:center}.header-text{flex:1}.header-photo{flex:0 0 30%}
 .header-photo img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%;display:block}
 .name{font-size:32px;font-weight:400;text-align:center;margin:0 0 12px}.links{text-align:center}
@@ -24,9 +24,9 @@ h2{font-size:22px;font-weight:400;margin:36px 0 8px}
 .news li.extra{display:none}.news.open li.extra{display:flex}
 .toggle{background:none;border:0;padding:4px 0;font:inherit;color:#1772d0;cursor:pointer}.toggle:hover{color:#f09228}
 .legend{margin:0 0 8px;color:#666;font-size:13px}
-.entry{display:flex;gap:24px;align-items:center;padding:14px 0}.media{flex:0 0 200px}.body{flex:1}.body p{margin:8px 0 0}
-.media video,.media img{width:200px;border-radius:6px;display:block}
-.tile{width:200px;height:120px;border-radius:6px;background:#eef3f9;color:#1f4e79;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:18px;padding:0 10px;box-sizing:border-box}
+.entry{display:flex;gap:24px;align-items:center;padding:14px 0}.media{flex:0 0 320px}.body{flex:1}.body p{margin:8px 0 0}
+.media video,.media img{width:320px;border-radius:6px;display:block}
+.tile{width:320px;height:120px;border-radius:6px;background:#eef3f9;color:#1f4e79;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:18px;padding:0 10px;box-sizing:border-box}
 .papertitle{font-weight:700}.me{font-weight:700;text-decoration:underline;text-underline-offset:2px}
 .award{color:#b5520b;font-weight:700}
 footer{margin-top:32px;text-align:right;color:#666;font-size:13px}
@@ -58,10 +58,11 @@ footer{margin-top:32px;text-align:right;color:#666;font-size:13px}
   <h2>News</h2>
   <ul class="news" id="news">
     <li><span class="date">Nov 2026</span><span>&#127908; Gave a spotlight talk on <b>OCLO</b> at the <a href="https://contact-rich-loco-manipulation.github.io/">CoRL 2026 Workshop on Contact-Rich Loco-Manipulation</a>.</span></li>
+    <li><span class="date">Nov 2026</span><span><b>RoboRAM</b> is now on <a href="https://arxiv.org/abs/2611.39179">arXiv</a>.</span></li>
     <li><span class="date">Oct 2026</span><span>&#127942; <b>OCLO</b> received the Best Paper Award at the <a href="https://sites.google.com/view/iros2026ws-wbc">IROS 2026 Workshop on Bridging Learning and Physics for Robust Whole-Body Robot Control</a>.</span></li>
     <li><span class="date">Oct 2026</span><span><b>OCLO</b> is now on <a href="https://arxiv.org/abs/2610.05678">arXiv</a>.</span></li>
     <li><span class="date">Jun 2026</span><span><b>CAMP</b> is now on <a href="https://arxiv.org/abs/2606.21188">arXiv</a>.</span></li>
-    <li><span class="date">Apr 2026</span><span><b>LHD</b> was accepted to IEEE Robotics and Automation Letters (RA-L).</span></li>
+    <li class="extra"><span class="date">Apr 2026</span><span><b>LHD</b> was accepted to IEEE Robotics and Automation Letters (RA-L).</span></li>
     <li class="extra"><span class="date">Dec 2025</span><span><b>LHD</b> is now on <a href="https://arxiv.org/abs/2512.13090">arXiv</a>.</span></li>
     <li class="extra"><span class="date">Sep 2025</span><span>Joined <a href="https://ucsdarclab.com/">ARCLab</a> at UC San Diego as an undergraduate research intern.</span></li>
     <li class="extra"><span class="date">Aug 2024</span><span>Joined the <a href="https://mlcs.yonsei.ac.kr/">MLCS Lab</a> at Yonsei University as an undergraduate research intern.</span></li>
@@ -70,8 +71,13 @@ footer{margin-top:32px;text-align:right;color:#666;font-size:13px}
 
   <h2>Publications</h2><p class="legend">* equal contribution, &dagger; equal advising</p>
 
+  <article class="entry"><div class="media"><video class="zoomable" src="data/physsteer.mp4" autoplay muted loop playsinline preload="metadata"></video></div><div class="body">
+    <span class="papertitle">PhysSteer: Probe Once, Then Steer a Frozen Flow Policy to Unseen Physics</span><br><span class="me">Seungho Yeom</span>, Michael C. Yip<br><em>Under review</em>
+  </div></article>
+
   <article class="entry"><div class="media"><img class="zoomable" src="images/roboram.jpg" alt="RoboRAM teaser figure"></div><div class="body">
-    <span class="papertitle">Random Access Memories: Robot Memory Realignment to Robustly Handle Task-Progress Perturbation at Test Time</span><br>Kuancheng Wang, <span class="me">Seungho Yeom</span>, Yuheng Zhi, Nikhil Uday Shinde, Sainan Liu, Michael C. Yip<br><em>Under review</em>
+    <span class="papertitle">Random Access Memories: Robot Memory Realignment to Robustly Handle Task-Progress Perturbation at Test Time</span><br>Kuancheng Wang, <span class="me">Seungho Yeom</span>, Yuheng Zhi, Nikhil Uday Shinde, Sainan Liu, Michael C. Yip<br><em>Under review</em><br>
+    <a href="https://arxiv.org/abs/2611.39179">arXiv</a> / <a href="https://kuanchengwang.github.io/RoboRAM/">Project Page</a>
   </div></article>
 
   <article class="entry"><div class="media"><img class="zoomable" src="images/look_again.jpg" alt="Active-to-Predictive Visual Recovery framework figure"></div><div class="body">
